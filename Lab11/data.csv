@@ -1,0 +1,11 @@
+ID,ProductName,Category,Price,Quantity,Revenue
+1,iPhone 15,Electronics,1200,5,6000
+2,Samsung S23,Electronics,900,8,7200
+3,MacBook Air,Electronics,1100,3,3300
+4,Nike Air Max,Fashion,150,12,1800
+5,Adidas Ultraboost,Fashion,180,10,1800
+6,Sony Headphone,Electronics,300,15,4500
+7,Levi's Jeans,Fashion,60,20,1200
+8,Coffee Maker,Home,80,7,560
+9,Desk Lamp,Home,25,30,750
+10,Gaming Mouse,Electronics,50,25,1250
